@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="SR">
+            <h2>CAR REGISTRATION</h2>
+        </div>
+        <form>
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+            </div>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+            <div class="input-group">
+                <label>CAR BRAND</label>
+                <select>
+                    <option selected disabled>PLEASE CHOOSE</option>
+                    <option>HONDA</option>
+                    <option>TOYOTA</option>
+                    <option>NISSAN</option>
+                </select>
+            </div>
+            <div class="gender-section">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender" id="male"> <label for="male">Male</label>
+                    <input type="radio" name="gender" id="female"> <label for="female">Female</label>
+                </div>
+            </div>
+            <button type="submit" class="register-btn">Register</button>
+        </form>
+    </div>
+
+    <h2 class="section-title">JUST FOR YOU</h2>
+
+    <div class="card-container">
+        <div class="course-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.pI4IV0KqRUM1hghhquIBIQHaFm?pid=ImgDet&w=184&h=138&c=7&dpr=1.1&o=7&rm=3" alt="IT">
+            <div class="card-content">
+                <h3>TOYOTA</h3>
+                <p>is best known for reliability and innovation, especially in hybrid technology like the Prius.</p>
+                <button class="card-btn blue-btn">BUY NOW</button>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.sYYwCD67nOmAhUH6c1QkPwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="CS">
+            <div class="card-content">
+                <h3>NISSAN</h3>
+                <p>stands out for its early push into electric vehicles, particularly with the Nissan Leaf.</p>
+                <button class="card-btn black-btn">BUY NOW</button>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.IfmPm3Tz4ACatac6KSVLEgHaEf?pid=ImgDet&w=184&h=111&c=7&dpr=1.1&o=7&rm=3" alt="IS">
+            <div class="card-content">
+                <h3>HONDA</h3>
+                <p>is recognized for efficient engines and strong engineering, producing cars, motorcycles, and more.</p>
+                <button class="card-btn yellow-btn">BUY NOW</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
